@@ -25,7 +25,7 @@ class Attributes extends Harin {
                 deploy: ['Hosting'],
                 package: ['NPM'],
             },
-            IDEs: ['VSCODE', 'Replit']
+            IDEs: ['VSCODE']
         });
 
         this.life = () => ({
